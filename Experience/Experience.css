@@ -1,0 +1,87 @@
+.experience-container{
+    padding-top:6rem;
+    text-align: left;
+}
+
+.outer-container{
+    display:flex;
+    flex-direction:row;
+    gap:70px;
+}
+
+.experience-container h1{
+}
+
+.work-container{
+    display:flex;
+    flex-direction:column;
+    margin-top:2.5rem;
+    gap:15px;
+}
+
+.box{
+    border:1px solid blacl;
+}
+
+.display-card{
+      border-radius:0.5rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+      padding: 1.5rem;
+      transition: all 0.3s ease;
+      cursor: pointer
+}
+
+.e-title{
+      font-size:1.25rem;
+      font-weight:bold;
+      color:#111827;
+      margin:0;
+      padding-top:8px;
+      padding-bottom:5px;
+}
+
+.periodbadge{
+
+      font-size:0.875rem;
+      color:#6b7280;
+      background-color:#f3f4f6;
+      padding:0.25rem 0.75rem;
+      border-radius:9999px;
+      width:fit-content;
+}
+
+.companyinfo{
+
+      display:flex;
+      align-items:center;
+      color:#6b7280;
+      margin-bottom:0.75rem;
+      padding-top:5px;
+}
+
+.company{
+    font-weight:600;
+    color:#374151;
+    
+}
+
+.card-icon{
+    font-size: 1.5rem;
+  color: #4b5563;
+}
+
+.icon-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom:5px;
+}
+
+.seperator{
+    margin:0 0.5rem;
+    
+}
+
+.location{
+    font-size:0.875rem;
+}
